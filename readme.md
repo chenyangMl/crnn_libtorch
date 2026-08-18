@@ -1,3 +1,5 @@
+
+
 ## Introduce
 Depolying pytorch-trained model with libtorch.
 
@@ -14,7 +16,7 @@ cmake -DCMAKE_PREFIX_PATH="/home/username/libtorch" ..
 make -j4
 ./CrnnDeploy ../src/crnn.pt ../src/keys.txt ../src/test.jpg
 ```
-Tips: modify the libtoch path for your lib path.
+Tips: modify the libtorch path for your lib path.
 
 ## Crnn convert usage
 You can convert your trained model with `convert.py`.
